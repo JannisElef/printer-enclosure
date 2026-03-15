@@ -1,5 +1,5 @@
-# Template Project
+# Printer Enclosure
 
 This is a template for a project.
 
-This README.md is hosted on [it's own GitHub Repository](https://github.com/JannisElef/project-template)
+This README.md is hosted on [it's own GitHub Repository](https://github.com/JannisElef/printer-enclosure)
